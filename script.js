@@ -9,7 +9,8 @@ const el = {
   loadingToggle: document.getElementById('on-loading'),
   errorToggle: document.getElementById('error-toggle'),
   errorText: document.getElementById('error-msg'),
-  accessToggle: document.getElementById('access-on-off'),
+  accessToggle1: document.getElementById('access-on-off-group'),
+  accessToggle2: document.getElementById('access-on-off-material')
 };
 
 let state = {
@@ -72,7 +73,6 @@ function openWorkspace(scriptSrc, onLoaded) {
   loadScript(scriptSrc, () => {
     onLoaded?.();
     resetInput();
-    el.accessToggle.checked = true;
   });
 }
 
@@ -120,7 +120,9 @@ el.form.addEventListener('submit', async (event) => {
     window.appState = state;
     state.groups = Array.isArray(data.groups) ? data.groups : [];
     openWorkspace('./admin.js', () => window.initApp?.(true, state.groups));
+    el.accessToggle1.checked = false;
   } else {
+    el.accessToggle2.checked = false;
     //const materials = Array.isArray(data.materials) ? data.materials : [];
     //openWorkspace('./user.js', () => window.initUserApp?.(materials));
   }

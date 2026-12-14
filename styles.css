@@ -206,10 +206,12 @@ body {
 }
 
 /*при кліку*/
-#access-on-off:checked ~ #authorship {
+#access-on-off-group:checked ~ #authorship, 
+#access-on-off-material:checked ~ #authorship {
   color: var(--fon-color);
 }
-#access-on-off:checked ~ #wrapper-form {
+#access-on-off-group:checked ~ #wrapper-form,
+#access-on-off-material:checked ~ #wraper-form {
   opacity: 0;
   visibility: hidden;
   pointer-events: none;
