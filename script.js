@@ -120,9 +120,9 @@ el.form.addEventListener('submit', async (event) => {
     window.appState = state;
     state.groups = Array.isArray(data.groups) ? data.groups : [];
     openWorkspace('./admin.js', () => window.initApp?.(true, state.groups));
-    el.accessToggle1.checked = false;
+    el.accessToggle1.checked = true;
   } else {
-    el.accessToggle2.checked = false;
+    el.accessToggle2.checked = true;
     //const materials = Array.isArray(data.materials) ? data.materials : [];
     //openWorkspace('./user.js', () => window.initUserApp?.(materials));
   }
