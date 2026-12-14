@@ -53,9 +53,9 @@ body {
   align-items: center;
   visibility: visible;
   opacity: 1;
-  transition: max-width 0.5s ease-in-out, 
-    visibility 0s 0.5s, 
-    opacity 0.3s ease-in-out 0.2s;
+  transition: max-width 0.7s ease-in-out, 
+    visibility 0s 0.7s, 
+    opacity 0.5s ease-in-out 0.2s;
 }
 #access-form {
   height: 50vmin;
@@ -201,7 +201,7 @@ body {
   display: flex;
   justify-content: flex-end;
   align-items: center;
-  transition: width 0.5s ease-in-out 0.5s;
+  transition: width 0.7s ease-in-out 0.7s;
 }
 #materials {
   flex: 1;
@@ -217,7 +217,7 @@ body {
   max-width: 0vmin;
   overflow: hidden;
   background-color: var(--color-accent-dark);
-  transition: max-width 0.5s ease-in-out 0.5s, width 0.5s ease-in-out 0.5s;
+  transition: max-width 0.7s ease-in-out 0.7s, width 0.7s ease-in-out 0.7s;
 }
 
 /*при наведені на ведені тексту*/
