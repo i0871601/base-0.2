@@ -39,15 +39,23 @@ body {
   display: none;
 }
 
-#access-form {
-  flex: 0 0 50vmin;
-  width: 50vmin;
+#wrraper-form {
+  width: 100%;
   height: 100%;
   display: flex;
-  flex-wrap: wrap;
+  justify-content: flex-start;
   align-items: center;
+}
+#access-form {
+  height: 50vmin;
+  aspect-ratio: 1 / 1;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
   align-content: center;
-  padding-left: 3rem;
+  padding: 0 3rem;
+  -webkit-animation: fadeOldUp 1s ease-in-out forwards;
+  animation: fadeUp 1s ease-in-out forwards; 
 }
 #access-code {
   flex: 1 1 auto;
@@ -171,7 +179,12 @@ body {
   transition: opacity 0.5s ease-in-out;
 }
 
-
+#wrraper-content {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+}
 #materials {
   flex: 1 1 auto;
   min-width: 0;
