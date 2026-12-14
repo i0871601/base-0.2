@@ -43,12 +43,15 @@ body {
     flex: 0 0 50vmin;
     width: 50vmin;
     height: 100%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding-left: 3rem;
 }
 
 #materials {
     flex: 1 1 auto;
     min-width: 0;
-    max-width: 50dvw;
     height: 100%;
 }
 
