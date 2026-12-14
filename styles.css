@@ -16,7 +16,7 @@ body {
   height: 100dvh;
   margin: 0;
   padding: 0;
-  background-color: var(--fon-color-3);
+  background-color: var(--fon-color);
   display: flex;
   justify-content: center;
   align-items: center;
@@ -37,6 +37,19 @@ body {
 
 .input {
   display: none;
+}
+
+#access {
+    flex: 0 0 50vmin;
+    width: 50vmin;
+    height: 100%;
+}
+
+#materials {
+    flex: 1 1 auto;
+    min-width: 0;
+    max-width: 50dvw;
+    height: 100%;
 }
 
 
