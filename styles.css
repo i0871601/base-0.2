@@ -18,7 +18,7 @@ body {
   padding: 0;
   background-color: var(--fon-color);
   display: flex;
-  justify-content: center;
+  justify-content: flex-end;
   align-items: center;
   position: relative;
   user-select: none;
@@ -45,6 +45,7 @@ body {
   display: flex;
   justify-content: flex-start;
   align-items: center;
+  transition: max-width 0.5s ease-in-out;
 }
 #access-form {
   height: 50vmin;
@@ -189,6 +190,7 @@ body {
   align-items: center;
   justify-content: flex-start;
   background-color: var(--fon-color);
+  transition: width 0.5s ease-in-out 0.5s;
 }
 #materials {
   flex: 1 1 auto;
@@ -196,6 +198,12 @@ body {
   height: 100%;
   max-width: 0%;
   overflow: hidden;
+}
+#groups {
+  width: 50vmin;
+  height: 100%;
+  max-width: 0vmin;
+  transition: max-width 0.5s ease-in-out 0.5s;
 }
 
 /*при наведені на ведені тексту*/
@@ -208,15 +216,19 @@ body {
 /*при кліку*/
 #access-on-off-group:checked ~ #authorship, 
 #access-on-off-material:checked ~ #authorship {
-  color: var(--fon-color);
+  /*color: var(--fon-color);*/
 }
 #access-on-off-group:checked ~ #wrapper-form,
 #access-on-off-material:checked ~ #wraper-form {
-  opacity: 0;
-  visibility: hidden;
   pointer-events: none;
+  max-width: calc(100% - 50vmin);
 }
-
+#access-on-off-group:checked ~ #wrapper-content {
+  width: 50vmin;
+}
+#access-on-off-group:checked ~ #wrapper-content #groups {
+  max-width: 50vmin;
+}
 
 #error-toggle:checked ~ #error-msg {
   opacity: 1;
