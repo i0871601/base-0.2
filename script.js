@@ -1,4 +1,4 @@
-//12.2026 Сікан І.В.
+// 12.2026 Сікан І.В.
 const WORKER_URL = 'https://base-sing-in.i087.workers.dev/';
 const MIN_LOADING_MS = 2000;
 const isLetter = (char) => /^[a-zA-Z]$/.test(char);
@@ -69,7 +69,6 @@ function resetInput(errorMsg = '') {
 }
 
 function openWorkspace(scriptSrc, onLoaded) {
-  sessionStorage.setItem('session', JSON.stringify(session));
   loadScript(scriptSrc, () => {
     onLoaded?.();
     resetInput();
