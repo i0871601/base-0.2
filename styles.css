@@ -38,3 +38,11 @@ body {
 .input {
   display: none;
 }
+
+
+@font-face {
+  font-family: 'SourceSans3';
+  src: url('SourceSans3-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
