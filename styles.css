@@ -39,7 +39,7 @@ body {
   display: none;
 }
 
-#access {
+#access-form {
     flex: 0 0 50vmin;
     width: 50vmin;
     height: 100%;
