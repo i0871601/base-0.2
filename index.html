@@ -7,32 +7,29 @@
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
-  <input type="checkbox" id="access-on-off" class="input">
-
-  <div id="access">
-    <form id="auth-form">
-      <input type="checkbox" id="error-toggle" class="input">
-      
-      <input type="text" id="access-code" name="access-code" placeholder="введіть код доступу" autocomplete="off" inputmode="latin" lang="en" autocapitalize="off" autocorrect="off" spellcheck="false" maxlength="10" autofocus>
-      
-      <input type="checkbox" id="on-loading" class="input">
-      <label for="on-loading" id="button">
-        <div id="on" class="button">
-          <span id="axis">
-            <div class="arrow">
-              <span></span>
-              <span></span>
+    <input type="checkbox" id="access-on-off" class="input">
+    
+    <form id="access-form">
+        <input type="checkbox" id="error-toggle" class="input">
+        
+        <input type="text" id="access-code" name="access-code" placeholder="введіть код доступу" autocomplete="off" inputmode="latin" lang="en" autocapitalize="off" autocorrect="off" spellcheck="false" maxlength="10" autofocus>
+        
+        <input type="checkbox" id="on-loading" class="input">
+        <label for="on-loading" id="button">
+            <div id="on" class="button">
+                <span id="axis">
+                    <div class="arrow">
+                        <span></span>
+                        <span></span>
+                    </div>
+                </span>
             </div>
-          </span>
-        </div>
-        <div id="loading" class="button">
-          <span></span>
-        </div>
-      </label>
-      
-      <p id="error-msg" class="error-text">невірний код доступу</p>
+            <div id="loading" class="button">
+                <span></span>
+            </div>
+        </label>
+        <p id="error-msg" class="error-text">невірний код доступу</p>
     </form>
-  </div>
 
 
   <div id="materials" content>
