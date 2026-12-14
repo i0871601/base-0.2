@@ -1,7 +1,7 @@
 function initApp(isAdmin, groups) {
     if (document.getElementById('groups')) return;
     document.getElementById('materials')?.insertAdjacentHTML(
-        'beforebegin', 
+        'afterend', 
         '<div id="groups"></div>'
     );
 }
