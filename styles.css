@@ -18,7 +18,7 @@ body {
   padding: 0;
   background-color: var(--fon-color);
   display: flex;
-  justify-content: flex-end;
+  justify-content: center;
   align-items: center;
   position: relative;
   user-select: none;
@@ -40,7 +40,12 @@ body {
 }
 
 #wrapper-form {
-  width: 100%;
+  position: absolute;
+  z-index: 3;
+  right: calc(100% - 50vmin);
+  overflow: hidden;
+  max-width: 50vmin;
+  width: 50vmin;
   height: 100%;
   display: flex;
   justify-content: flex-start;
@@ -182,15 +187,17 @@ body {
 }
 
 #wrapper-content {
-  width: calc(100% - 50vmin);
+  width: 0vmin;
   height: 100%;
+  overflow: hidden;
   position: absolute;
+  z-index: 5;
   top: 0;
-  right: 0;
+  left: calc(100% - 50vmin);
   display: flex;
   align-items: center;
   justify-content: flex-start;
-  background-color: var(--fon-color);
+  /* background-color: var(--fon-color); */
   transition: width 0.7s ease-in-out 0.7s;
 }
 #materials {
